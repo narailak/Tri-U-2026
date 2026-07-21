@@ -8,7 +8,7 @@ const char* ssid = "@JumboPlusIoT";
 const char* password = "itgstkjy";
 
 // 2. วาง URL ที่ก๊อปปี้มาจาก Google Apps Script ทั้งหมดลงตรงนี้
-const String GOOGLE_WEB_APP_URL = "https://script.google.com/macros/s/AKfycbwQFG-emB93RMfsUf7bAdT1fn4ypfq9Nz303DLnj9ZJbSZg9bXV4QEi4sz7z8rghzKqgQ/exec"; 
+const String GOOGLE_WEB_APP_URL = "https://script.google.com/macros/s/AKfycbzYUqp60jJJRrPfd7RtRe_rfBRIyL4cSBWHTnhYqXBxY6Gr6CUC5Dj7_paaFBFAJ92Qgg/exec"; 
 
 // โครงสร้างขาสัญญาณของเซนเซอร์แต่ละตัว
 struct SensorConfig {
